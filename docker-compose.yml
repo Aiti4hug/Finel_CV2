@@ -1,0 +1,11 @@
+version: "3"
+
+services:
+  finel_cv:
+    build: .
+    container_name: finel_cv2
+    volumes:
+      - .:/app
+    devices:
+      - /dev/video0:/dev/video0
+    restart: unless-stopped
